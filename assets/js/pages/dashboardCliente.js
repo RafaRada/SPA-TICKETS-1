@@ -1,4 +1,4 @@
-import { ticketService } from '../services/api.js';
+-import { ticketService } from '../services/api.js';
 
 export async function DashboardClienteView(container) {
     const sessionData = localStorage.getItem('user');
